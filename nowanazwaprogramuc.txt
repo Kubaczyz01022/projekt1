@@ -4,7 +4,7 @@ int main(){\
 
 int x = 100;
 	printf("wartosc liczby:",x)
-	
+	printf("wartosc liczby:",x+1)
 	print{"heloo wolrd"}
 	return 0;
 }
