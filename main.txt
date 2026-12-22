@@ -8,3 +8,4 @@ Developujemy poraz trzeci ...
 dodajemy auta do garażu 
 master of develop
 dodanie nowej linijki na github.
+druga linijka dopisana na github
