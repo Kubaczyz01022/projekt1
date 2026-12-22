@@ -2,10 +2,11 @@
 
 int main(){\
 
-int x = 100;
+int x = 100; int y = 200;
 	printf("wartosc liczby:",x)
 	printf("wartosc liczby:",x+1)
 	printf("wartosc liczby:",x+3)
 	print{"heloo wolrd"}
+	printf("wybrana liczba",x,y);
 	return 0;
 }
